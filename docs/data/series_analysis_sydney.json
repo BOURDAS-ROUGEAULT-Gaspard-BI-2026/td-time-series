@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T14:50:47Z",
+  "generated_at": "2026-12-28T16:10:10Z",
   "location": {
     "slug": "sydney",
     "name": "Sydney",
@@ -11,1217 +11,1217 @@
   "raw": [
     {
       "day": 0,
-      "date": "2026-09-23",
-      "value": 451.3
-    },
-    {
-      "day": 1,
-      "date": "2026-09-24",
-      "value": 455.1
-    },
-    {
-      "day": 2,
-      "date": "2026-09-25",
-      "value": 449.3
-    },
-    {
-      "day": 3,
-      "date": "2026-09-26",
-      "value": 463.0
-    },
-    {
-      "day": 4,
-      "date": "2026-09-27",
-      "value": 440.5
-    },
-    {
-      "day": 5,
-      "date": "2026-09-28",
-      "value": 440.4
-    },
-    {
-      "day": 6,
-      "date": "2026-09-29",
-      "value": 447.8
-    },
-    {
-      "day": 7,
       "date": "2026-09-30",
       "value": 448.4
     },
     {
-      "day": 8,
+      "day": 1,
       "date": "2026-10-01",
       "value": 452.7
     },
     {
-      "day": 9,
+      "day": 2,
       "date": "2026-10-02",
       "value": 456.3
     },
     {
-      "day": 10,
+      "day": 3,
       "date": "2026-10-03",
       "value": 452.0
     },
     {
-      "day": 11,
+      "day": 4,
       "date": "2026-10-04",
       "value": 452.2
     },
     {
-      "day": 12,
+      "day": 5,
       "date": "2026-10-05",
       "value": 451.0
     },
     {
-      "day": 13,
+      "day": 6,
       "date": "2026-10-06",
       "value": 449.8
     },
     {
-      "day": 14,
+      "day": 7,
       "date": "2026-10-07",
       "value": 439.6
     },
     {
-      "day": 15,
+      "day": 8,
       "date": "2026-10-08",
       "value": 443.7
     },
     {
-      "day": 16,
+      "day": 9,
       "date": "2026-10-09",
       "value": 452.3
     },
     {
-      "day": 17,
+      "day": 10,
       "date": "2026-10-10",
       "value": 452.9
     },
     {
-      "day": 18,
+      "day": 11,
       "date": "2026-10-11",
       "value": 444.7
     },
     {
-      "day": 19,
+      "day": 12,
       "date": "2026-10-12",
       "value": 459.0
     },
     {
-      "day": 20,
+      "day": 13,
       "date": "2026-10-13",
       "value": 441.8
     },
     {
-      "day": 21,
+      "day": 14,
       "date": "2026-10-14",
       "value": 439.7
     },
     {
-      "day": 22,
+      "day": 15,
       "date": "2026-10-15",
       "value": 442.2
     },
     {
-      "day": 23,
+      "day": 16,
       "date": "2026-10-16",
       "value": 440.3
     },
     {
-      "day": 24,
+      "day": 17,
       "date": "2026-10-17",
       "value": 442.2
     },
     {
-      "day": 25,
+      "day": 18,
       "date": "2026-10-18",
       "value": 449.8
     },
     {
-      "day": 26,
+      "day": 19,
       "date": "2026-10-19",
       "value": 450.7
     },
     {
-      "day": 27,
+      "day": 20,
       "date": "2026-10-20",
       "value": 445.4
     },
     {
-      "day": 28,
+      "day": 21,
       "date": "2026-10-21",
       "value": 446.5
     },
     {
-      "day": 29,
+      "day": 22,
       "date": "2026-10-22",
       "value": 440.3
     },
     {
-      "day": 30,
+      "day": 23,
       "date": "2026-10-23",
       "value": 440.2
     },
     {
-      "day": 31,
+      "day": 24,
       "date": "2026-10-24",
       "value": 449.0
     },
     {
-      "day": 32,
+      "day": 25,
       "date": "2026-10-25",
       "value": 446.2
     },
     {
-      "day": 33,
+      "day": 26,
       "date": "2026-10-26",
       "value": 442.0
     },
     {
-      "day": 34,
+      "day": 27,
       "date": "2026-10-27",
       "value": 445.2
     },
     {
-      "day": 35,
+      "day": 28,
       "date": "2026-10-28",
       "value": 442.9
     },
     {
-      "day": 36,
+      "day": 29,
       "date": "2026-10-29",
       "value": 445.0
     },
     {
-      "day": 37,
+      "day": 30,
       "date": "2026-10-30",
       "value": 452.2
     },
     {
-      "day": 38,
+      "day": 31,
       "date": "2026-10-31",
       "value": 445.3
     },
     {
-      "day": 39,
+      "day": 32,
       "date": "2026-11-01",
       "value": 443.8
     },
     {
-      "day": 40,
+      "day": 33,
       "date": "2026-11-02",
       "value": 446.8
     },
     {
-      "day": 41,
+      "day": 34,
       "date": "2026-11-03",
       "value": 446.4
     },
     {
-      "day": 42,
+      "day": 35,
       "date": "2026-11-04",
       "value": 445.1
     },
     {
-      "day": 43,
+      "day": 36,
       "date": "2026-11-05",
       "value": 442.5
     },
     {
-      "day": 44,
+      "day": 37,
       "date": "2026-11-06",
       "value": 443.7
     },
     {
-      "day": 45,
+      "day": 38,
       "date": "2026-11-07",
       "value": 451.3
     },
     {
-      "day": 46,
+      "day": 39,
       "date": "2026-11-08",
       "value": 439.5
     },
     {
-      "day": 47,
+      "day": 40,
       "date": "2026-11-09",
       "value": 441.1
     },
     {
-      "day": 48,
+      "day": 41,
       "date": "2026-11-10",
       "value": 446.6
     },
     {
-      "day": 49,
+      "day": 42,
       "date": "2026-11-11",
       "value": 453.8
     },
     {
-      "day": 50,
+      "day": 43,
       "date": "2026-11-12",
       "value": 441.3
     },
     {
-      "day": 51,
+      "day": 44,
       "date": "2026-11-13",
       "value": 450.8
     },
     {
-      "day": 52,
+      "day": 45,
       "date": "2026-11-14",
       "value": 462.5
     },
     {
-      "day": 53,
+      "day": 46,
       "date": "2026-11-15",
       "value": 441.2
     },
     {
-      "day": 54,
+      "day": 47,
       "date": "2026-11-16",
       "value": 440.1
     },
     {
-      "day": 55,
+      "day": 48,
       "date": "2026-11-17",
       "value": 444.2
     },
     {
-      "day": 56,
+      "day": 49,
       "date": "2026-11-18",
       "value": 452.9
     },
     {
-      "day": 57,
+      "day": 50,
       "date": "2026-11-19",
       "value": 445.7
     },
     {
-      "day": 58,
+      "day": 51,
       "date": "2026-11-20",
       "value": 443.6
     },
     {
-      "day": 59,
+      "day": 52,
       "date": "2026-11-21",
       "value": 446.4
     },
     {
-      "day": 60,
+      "day": 53,
       "date": "2026-11-22",
       "value": 458.9
     },
     {
-      "day": 61,
+      "day": 54,
       "date": "2026-11-23",
       "value": 450.3
     },
     {
-      "day": 62,
+      "day": 55,
       "date": "2026-11-24",
       "value": 440.1
     },
     {
-      "day": 63,
+      "day": 56,
       "date": "2026-11-25",
       "value": 439.3
     },
     {
-      "day": 64,
+      "day": 57,
       "date": "2026-11-26",
       "value": 442.0
     },
     {
-      "day": 65,
+      "day": 58,
       "date": "2026-11-27",
       "value": 442.1
     },
     {
-      "day": 66,
+      "day": 59,
       "date": "2026-11-28",
       "value": 444.1
     },
     {
-      "day": 67,
+      "day": 60,
       "date": "2026-11-29",
       "value": 447.6
     },
     {
-      "day": 68,
+      "day": 61,
       "date": "2026-11-30",
       "value": 444.4
     },
     {
-      "day": 69,
+      "day": 62,
       "date": "2026-12-01",
       "value": 439.6
     },
     {
-      "day": 70,
+      "day": 63,
       "date": "2026-12-02",
       "value": 446.7
     },
     {
-      "day": 71,
+      "day": 64,
       "date": "2026-12-03",
       "value": 453.0
     },
     {
-      "day": 72,
+      "day": 65,
       "date": "2026-12-04",
       "value": 448.6
     },
     {
-      "day": 73,
+      "day": 66,
       "date": "2026-12-05",
       "value": 442.1
     },
     {
-      "day": 74,
+      "day": 67,
       "date": "2026-12-06",
       "value": 443.4
     },
     {
-      "day": 75,
+      "day": 68,
       "date": "2026-12-07",
       "value": 451.4
     },
     {
-      "day": 76,
+      "day": 69,
       "date": "2026-12-08",
       "value": 440.2
     },
     {
-      "day": 77,
+      "day": 70,
       "date": "2026-12-09",
       "value": 448.1
     },
     {
-      "day": 78,
+      "day": 71,
       "date": "2026-12-10",
       "value": 445.0
     },
     {
-      "day": 79,
+      "day": 72,
       "date": "2026-12-11",
       "value": 451.6
     },
     {
-      "day": 80,
+      "day": 73,
       "date": "2026-12-12",
       "value": 444.1
     },
     {
-      "day": 81,
+      "day": 74,
       "date": "2026-12-13",
       "value": 452.1
     },
     {
-      "day": 82,
+      "day": 75,
       "date": "2026-12-14",
       "value": 459.0
     },
     {
-      "day": 83,
+      "day": 76,
       "date": "2026-12-15",
       "value": 445.4
     },
     {
-      "day": 84,
+      "day": 77,
       "date": "2026-12-16",
       "value": 440.5
     },
     {
-      "day": 85,
+      "day": 78,
       "date": "2026-12-17",
       "value": 443.5
     },
     {
-      "day": 86,
+      "day": 79,
       "date": "2026-12-18",
       "value": 440.5
     },
     {
-      "day": 87,
+      "day": 80,
       "date": "2026-12-19",
       "value": 441.0
     },
     {
-      "day": 88,
+      "day": 81,
       "date": "2026-12-20",
       "value": 443.5
     },
     {
-      "day": 89,
+      "day": 82,
       "date": "2026-12-21",
-      "value": 448.2
+      "value": 447.9
+    },
+    {
+      "day": 83,
+      "date": "2026-12-22",
+      "value": 446.4
+    },
+    {
+      "day": 84,
+      "date": "2026-12-23",
+      "value": 447.7
+    },
+    {
+      "day": 85,
+      "date": "2026-12-24",
+      "value": 441.2
+    },
+    {
+      "day": 86,
+      "date": "2026-12-25",
+      "value": 439.8
+    },
+    {
+      "day": 87,
+      "date": "2026-12-26",
+      "value": 445.4
+    },
+    {
+      "day": 88,
+      "date": "2026-12-27",
+      "value": 455.9
+    },
+    {
+      "day": 89,
+      "date": "2026-12-28",
+      "value": 461.2
     }
   ],
   "gaps": [],
   "rolling_mean": [
     {
       "day": 0,
-      "value": 451.3
+      "value": 448.4
     },
     {
       "day": 1,
-      "value": 453.2
+      "value": 450.55
     },
     {
       "day": 2,
-      "value": 451.9
+      "value": 452.47
     },
     {
       "day": 3,
-      "value": 454.68
+      "value": 452.35
     },
     {
       "day": 4,
-      "value": 451.84
+      "value": 452.32
     },
     {
       "day": 5,
-      "value": 449.93
+      "value": 452.1
     },
     {
       "day": 6,
-      "value": 449.63
-    },
-    {
-      "day": 7,
-      "value": 449.21
-    },
-    {
-      "day": 8,
-      "value": 448.87
-    },
-    {
-      "day": 9,
-      "value": 449.87
-    },
-    {
-      "day": 10,
-      "value": 448.3
-    },
-    {
-      "day": 11,
-      "value": 449.97
-    },
-    {
-      "day": 12,
-      "value": 451.49
-    },
-    {
-      "day": 13,
       "value": 451.77
     },
     {
-      "day": 14,
+      "day": 7,
       "value": 450.51
     },
     {
-      "day": 15,
+      "day": 8,
       "value": 449.23
     },
     {
-      "day": 16,
+      "day": 9,
       "value": 448.66
     },
     {
-      "day": 17,
+      "day": 10,
       "value": 448.79
     },
     {
-      "day": 18,
+      "day": 11,
       "value": 447.71
     },
     {
-      "day": 19,
+      "day": 12,
       "value": 448.86
     },
     {
-      "day": 20,
+      "day": 13,
       "value": 447.71
     },
     {
-      "day": 21,
+      "day": 14,
       "value": 447.73
     },
     {
-      "day": 22,
+      "day": 15,
       "value": 447.51
     },
     {
-      "day": 23,
+      "day": 16,
       "value": 445.8
     },
     {
-      "day": 24,
+      "day": 17,
       "value": 444.27
     },
     {
-      "day": 25,
+      "day": 18,
       "value": 445.0
     },
     {
-      "day": 26,
+      "day": 19,
       "value": 443.81
     },
     {
-      "day": 27,
+      "day": 20,
       "value": 444.33
     },
     {
-      "day": 28,
+      "day": 21,
       "value": 445.3
     },
     {
-      "day": 29,
+      "day": 22,
       "value": 445.03
     },
     {
-      "day": 30,
+      "day": 23,
       "value": 445.01
     },
     {
-      "day": 31,
+      "day": 24,
       "value": 445.99
     },
     {
-      "day": 32,
+      "day": 25,
       "value": 445.47
     },
     {
-      "day": 33,
+      "day": 26,
       "value": 444.23
     },
     {
-      "day": 34,
+      "day": 27,
       "value": 444.2
     },
     {
-      "day": 35,
+      "day": 28,
       "value": 443.69
     },
     {
-      "day": 36,
+      "day": 29,
       "value": 444.36
     },
     {
-      "day": 37,
+      "day": 30,
       "value": 446.07
     },
     {
-      "day": 38,
+      "day": 31,
       "value": 445.54
     },
     {
-      "day": 39,
+      "day": 32,
       "value": 445.2
     },
     {
-      "day": 40,
+      "day": 33,
       "value": 445.89
     },
     {
-      "day": 41,
+      "day": 34,
       "value": 446.06
     },
     {
-      "day": 42,
+      "day": 35,
       "value": 446.37
     },
     {
-      "day": 43,
+      "day": 36,
       "value": 446.01
     },
     {
-      "day": 44,
+      "day": 37,
       "value": 444.8
     },
     {
-      "day": 45,
+      "day": 38,
       "value": 445.66
     },
     {
-      "day": 46,
+      "day": 39,
       "value": 445.04
     },
     {
-      "day": 47,
+      "day": 40,
       "value": 444.23
     },
     {
-      "day": 48,
+      "day": 41,
       "value": 444.26
     },
     {
-      "day": 49,
+      "day": 42,
       "value": 445.5
     },
     {
-      "day": 50,
+      "day": 43,
       "value": 445.33
     },
     {
-      "day": 51,
+      "day": 44,
       "value": 446.34
     },
     {
-      "day": 52,
+      "day": 45,
       "value": 447.94
     },
     {
-      "day": 53,
+      "day": 46,
       "value": 448.19
     },
     {
-      "day": 54,
+      "day": 47,
       "value": 448.04
     },
     {
-      "day": 55,
+      "day": 48,
       "value": 447.7
     },
     {
-      "day": 56,
+      "day": 49,
       "value": 447.57
     },
     {
-      "day": 57,
+      "day": 50,
       "value": 448.2
     },
     {
-      "day": 58,
+      "day": 51,
       "value": 447.17
     },
     {
-      "day": 59,
+      "day": 52,
       "value": 444.87
     },
     {
-      "day": 60,
+      "day": 53,
       "value": 447.4
     },
     {
-      "day": 61,
+      "day": 54,
       "value": 448.86
     },
     {
-      "day": 62,
+      "day": 55,
       "value": 448.27
     },
     {
-      "day": 63,
+      "day": 56,
       "value": 446.33
     },
     {
-      "day": 64,
+      "day": 57,
       "value": 445.8
     },
     {
-      "day": 65,
+      "day": 58,
       "value": 445.59
     },
     {
-      "day": 66,
+      "day": 59,
       "value": 445.26
     },
     {
-      "day": 67,
+      "day": 60,
       "value": 443.64
     },
     {
-      "day": 68,
+      "day": 61,
       "value": 442.8
     },
     {
-      "day": 69,
+      "day": 62,
       "value": 442.73
     },
     {
-      "day": 70,
+      "day": 63,
       "value": 443.79
     },
     {
-      "day": 71,
+      "day": 64,
       "value": 445.36
     },
     {
-      "day": 72,
+      "day": 65,
       "value": 446.29
     },
     {
-      "day": 73,
+      "day": 66,
       "value": 446.0
     },
     {
-      "day": 74,
+      "day": 67,
       "value": 445.4
     },
     {
-      "day": 75,
+      "day": 68,
       "value": 446.4
     },
     {
-      "day": 76,
+      "day": 69,
       "value": 446.49
     },
     {
-      "day": 77,
+      "day": 70,
       "value": 446.69
     },
     {
-      "day": 78,
+      "day": 71,
       "value": 445.54
     },
     {
-      "day": 79,
+      "day": 72,
       "value": 445.97
     },
     {
-      "day": 80,
+      "day": 73,
       "value": 446.26
     },
     {
-      "day": 81,
+      "day": 74,
       "value": 447.5
     },
     {
-      "day": 82,
+      "day": 75,
       "value": 448.59
     },
     {
-      "day": 83,
+      "day": 76,
       "value": 449.33
     },
     {
-      "day": 84,
+      "day": 77,
       "value": 448.24
     },
     {
-      "day": 85,
+      "day": 78,
       "value": 448.03
     },
     {
-      "day": 86,
+      "day": 79,
       "value": 446.44
     },
     {
-      "day": 87,
+      "day": 80,
       "value": 446.0
     },
     {
-      "day": 88,
+      "day": 81,
       "value": 444.77
     },
     {
+      "day": 82,
+      "value": 443.19
+    },
+    {
+      "day": 83,
+      "value": 443.33
+    },
+    {
+      "day": 84,
+      "value": 444.36
+    },
+    {
+      "day": 85,
+      "value": 444.03
+    },
+    {
+      "day": 86,
+      "value": 443.93
+    },
+    {
+      "day": 87,
+      "value": 444.56
+    },
+    {
+      "day": 88,
+      "value": 446.33
+    },
+    {
       "day": 89,
-      "value": 443.23
+      "value": 448.23
     }
   ],
   "exp_smoothed": [
     {
       "day": 0,
-      "value": 451.3
+      "value": 448.4
     },
     {
       "day": 1,
-      "value": 452.44
+      "value": 449.69
     },
     {
       "day": 2,
-      "value": 451.5
+      "value": 451.67
     },
     {
       "day": 3,
-      "value": 454.95
-    },
-    {
-      "day": 4,
-      "value": 450.62
-    },
-    {
-      "day": 5,
-      "value": 447.55
-    },
-    {
-      "day": 6,
-      "value": 447.62
-    },
-    {
-      "day": 7,
-      "value": 447.85
-    },
-    {
-      "day": 8,
-      "value": 449.31
-    },
-    {
-      "day": 9,
-      "value": 451.41
-    },
-    {
-      "day": 10,
-      "value": 451.59
-    },
-    {
-      "day": 11,
       "value": 451.77
     },
     {
+      "day": 4,
+      "value": 451.9
+    },
+    {
+      "day": 5,
+      "value": 451.63
+    },
+    {
+      "day": 6,
+      "value": 451.08
+    },
+    {
+      "day": 7,
+      "value": 447.64
+    },
+    {
+      "day": 8,
+      "value": 446.46
+    },
+    {
+      "day": 9,
+      "value": 448.21
+    },
+    {
+      "day": 10,
+      "value": 449.62
+    },
+    {
+      "day": 11,
+      "value": 448.14
+    },
+    {
       "day": 12,
-      "value": 451.54
+      "value": 451.4
     },
     {
       "day": 13,
-      "value": 451.02
+      "value": 448.52
     },
     {
       "day": 14,
-      "value": 447.59
-    },
-    {
-      "day": 15,
-      "value": 446.42
-    },
-    {
-      "day": 16,
-      "value": 448.18
-    },
-    {
-      "day": 17,
-      "value": 449.6
-    },
-    {
-      "day": 18,
-      "value": 448.13
-    },
-    {
-      "day": 19,
-      "value": 451.39
-    },
-    {
-      "day": 20,
-      "value": 448.51
-    },
-    {
-      "day": 21,
       "value": 445.87
     },
     {
-      "day": 22,
+      "day": 15,
       "value": 444.77
     },
     {
-      "day": 23,
+      "day": 16,
       "value": 443.43
     },
     {
-      "day": 24,
+      "day": 17,
       "value": 443.06
     },
     {
-      "day": 25,
+      "day": 18,
       "value": 445.08
     },
     {
-      "day": 26,
+      "day": 19,
       "value": 446.77
     },
     {
-      "day": 27,
+      "day": 20,
       "value": 446.36
     },
     {
-      "day": 28,
+      "day": 21,
       "value": 446.4
     },
     {
-      "day": 29,
+      "day": 22,
       "value": 444.57
     },
     {
-      "day": 30,
+      "day": 23,
       "value": 443.26
     },
     {
-      "day": 31,
+      "day": 24,
       "value": 444.98
     },
     {
-      "day": 32,
+      "day": 25,
       "value": 445.35
     },
     {
-      "day": 33,
+      "day": 26,
       "value": 444.35
     },
     {
-      "day": 34,
+      "day": 27,
       "value": 444.61
     },
     {
-      "day": 35,
+      "day": 28,
       "value": 444.1
     },
     {
-      "day": 36,
+      "day": 29,
       "value": 444.37
     },
     {
-      "day": 37,
+      "day": 30,
       "value": 446.72
     },
     {
-      "day": 38,
+      "day": 31,
       "value": 446.29
     },
     {
-      "day": 39,
+      "day": 32,
       "value": 445.54
     },
     {
-      "day": 40,
+      "day": 33,
       "value": 445.92
     },
     {
-      "day": 41,
+      "day": 34,
       "value": 446.06
     },
     {
-      "day": 42,
+      "day": 35,
       "value": 445.77
     },
     {
-      "day": 43,
+      "day": 36,
       "value": 444.79
     },
     {
-      "day": 44,
+      "day": 37,
       "value": 444.46
     },
     {
-      "day": 45,
+      "day": 38,
       "value": 446.51
     },
     {
-      "day": 46,
+      "day": 39,
       "value": 444.41
     },
     {
-      "day": 47,
+      "day": 40,
       "value": 443.42
     },
     {
-      "day": 48,
+      "day": 41,
       "value": 444.37
     },
     {
-      "day": 49,
+      "day": 42,
       "value": 447.2
     },
     {
-      "day": 50,
+      "day": 43,
       "value": 445.43
     },
     {
-      "day": 51,
+      "day": 44,
       "value": 447.04
     },
     {
-      "day": 52,
+      "day": 45,
       "value": 451.68
     },
     {
-      "day": 53,
+      "day": 46,
       "value": 448.54
     },
     {
-      "day": 54,
+      "day": 47,
       "value": 446.01
     },
     {
-      "day": 55,
+      "day": 48,
       "value": 445.47
     },
     {
-      "day": 56,
+      "day": 49,
       "value": 447.7
     },
     {
-      "day": 57,
+      "day": 50,
       "value": 447.1
     },
     {
-      "day": 58,
+      "day": 51,
       "value": 446.05
     },
     {
-      "day": 59,
+      "day": 52,
       "value": 446.15
     },
     {
-      "day": 60,
+      "day": 53,
       "value": 449.97
     },
     {
-      "day": 61,
+      "day": 54,
       "value": 450.07
     },
     {
-      "day": 62,
+      "day": 55,
       "value": 447.08
     },
     {
-      "day": 63,
+      "day": 56,
       "value": 444.75
     },
     {
-      "day": 64,
+      "day": 57,
       "value": 443.92
     },
     {
-      "day": 65,
+      "day": 58,
       "value": 443.37
     },
     {
-      "day": 66,
+      "day": 59,
       "value": 443.59
     },
     {
-      "day": 67,
+      "day": 60,
       "value": 444.79
     },
     {
-      "day": 68,
+      "day": 61,
       "value": 444.67
     },
     {
-      "day": 69,
+      "day": 62,
       "value": 443.15
     },
     {
-      "day": 70,
+      "day": 63,
       "value": 444.21
     },
     {
-      "day": 71,
+      "day": 64,
       "value": 446.85
     },
     {
-      "day": 72,
+      "day": 65,
       "value": 447.38
     },
     {
-      "day": 73,
+      "day": 66,
       "value": 445.8
     },
     {
-      "day": 74,
+      "day": 67,
       "value": 445.08
     },
     {
-      "day": 75,
+      "day": 68,
       "value": 446.98
     },
     {
-      "day": 76,
+      "day": 69,
       "value": 444.95
     },
     {
-      "day": 77,
+      "day": 70,
       "value": 445.89
     },
     {
-      "day": 78,
+      "day": 71,
       "value": 445.62
     },
     {
-      "day": 79,
+      "day": 72,
       "value": 447.41
     },
     {
-      "day": 80,
+      "day": 73,
       "value": 446.42
     },
     {
-      "day": 81,
+      "day": 74,
       "value": 448.12
     },
     {
-      "day": 82,
+      "day": 75,
       "value": 451.38
     },
     {
-      "day": 83,
+      "day": 76,
       "value": 449.59
     },
     {
-      "day": 84,
+      "day": 77,
       "value": 446.86
     },
     {
-      "day": 85,
+      "day": 78,
       "value": 445.85
     },
     {
-      "day": 86,
+      "day": 79,
       "value": 444.25
     },
     {
-      "day": 87,
+      "day": 80,
       "value": 443.27
     },
     {
-      "day": 88,
+      "day": 81,
       "value": 443.34
     },
     {
+      "day": 82,
+      "value": 444.71
+    },
+    {
+      "day": 83,
+      "value": 445.22
+    },
+    {
+      "day": 84,
+      "value": 445.96
+    },
+    {
+      "day": 85,
+      "value": 444.53
+    },
+    {
+      "day": 86,
+      "value": 443.11
+    },
+    {
+      "day": 87,
+      "value": 443.8
+    },
+    {
+      "day": 88,
+      "value": 447.43
+    },
+    {
       "day": 89,
-      "value": 444.8
+      "value": 451.56
     }
   ],
   "projection": [
     {
       "day": 90,
-      "date": "2026-12-22",
-      "value": 444.8
+      "date": "2026-12-29",
+      "value": 445.88
     },
     {
       "day": 91,
-      "date": "2026-12-23",
-      "value": 444.76
+      "date": "2026-12-30",
+      "value": 445.87
     },
     {
       "day": 92,
-      "date": "2026-12-24",
-      "value": 444.72
+      "date": "2026-12-31",
+      "value": 445.86
     },
     {
       "day": 93,
-      "date": "2026-12-25",
-      "value": 444.68
+      "date": "2027-01-01",
+      "value": 445.84
     },
     {
       "day": 94,
-      "date": "2026-12-26",
-      "value": 444.64
+      "date": "2027-01-02",
+      "value": 445.83
     },
     {
       "day": 95,
-      "date": "2026-12-27",
-      "value": 444.6
+      "date": "2027-01-03",
+      "value": 445.81
     },
     {
       "day": 96,
-      "date": "2026-12-28",
-      "value": 444.56
+      "date": "2027-01-04",
+      "value": 445.8
     }
   ],
-  "trend_slope_per_day": -0.0398,
+  "trend_slope_per_day": -0.0134,
   "honest_note": "Projection covers 7 days ahead from 90 days of real CO2 history for Sydney (0 known gap(s) in the source data). This is a straight line through one seasonal window of real atmospheric data -- CO2 has a well-known yearly cycle (lower during the local growing season, higher in winter; Sydney is in the Southern Hemisphere, so its seasons are inverted relative to Europe), so a 90-day trend should NOT be extrapolated across season boundaries. Trust this projection only a few days out."
 }
